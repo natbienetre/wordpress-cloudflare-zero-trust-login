@@ -20,7 +20,7 @@
         "composer/installers": "^2.3"
     },
     "require-dev": {
-        "wp-cli/wp-cli-bundle": "^2.12",
+        "wp-cli/wp-cli-bundle": "^3.0",
         "phpunit/phpunit": "^9.6.33",
         "yoast/phpunit-polyfills": "^2"
     },
